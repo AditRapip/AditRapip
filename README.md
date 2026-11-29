@@ -102,7 +102,10 @@ Built with an AI coding agent: I wrote the specs and tested the results, the age
 
 ## Activity
 
-<img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AditRapip&bg_color=00000000&color=b5432a&line=b5432a&point=1c1b18&area=true&area_color=b5432a&hide_border=true&custom_title=Contributions%20over%20the%20last%2030%20days" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img alt="Contribution activity graph, last 30 days" src="assets/activity-light.svg" width="100%">
+</picture>
 
 ---
 
